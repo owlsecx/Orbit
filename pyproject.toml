@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orbit"
+version = "1.0"
+description = "Strategic network reconnaissance — active and passive layer-2/3 discovery: ARP sweep, IPv6 NDP (active neighbor solicitation and passive sniffing) with Router-Advertisement option extraction, OS fingerprinting, MAC vendor lookup, a TCP port scanner with banner grabbing, an IPv6 address calculator, and TXT/JSON/CSV/HTML export"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-2.0" }
+authors = [{ name = "khaled.s.haddad" }]
+keywords = ["network", "reconnaissance", "arp", "ipv6", "ndp", "port-scanner", "scapy", "recon", "owlsec"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: GNU General Public License v2 (GPLv2)",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = [
+    "scapy",
+]
+
+[project.optional-dependencies]
+progress = ["tqdm"]
+
+[project.urls]
+Homepage = "https://owlsec.org"
+
+[project.scripts]
+Orbit = "orbit.entry_point:main"
+
+[tool.setuptools]
+packages = ["orbit"]

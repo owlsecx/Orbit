@@ -1,0 +1,14 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Orbit
+GenericName=Network Recon Scanner
+Comment=Network discovery and active/passive reconnaissance (ARP, IPv6 NDP, ports)
+Exec=x-terminal-emulator -e bash -c "sudo /usr/bin/Orbit; read -n1 -s -r -p 'Press any key to close...'"
+Icon=/usr/share/icons/Owl.png
+Terminal=false
+Categories=ORecon;
+Keywords=Orbit;owlsec;security;recon;
+StartupNotify=true
