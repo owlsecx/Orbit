@@ -8,7 +8,7 @@ version = "1.0"
 description = "Strategic network reconnaissance — active and passive layer-2/3 discovery: ARP sweep, IPv6 NDP (active neighbor solicitation and passive sniffing) with Router-Advertisement option extraction, OS fingerprinting, MAC vendor lookup, a TCP port scanner with banner grabbing, an IPv6 address calculator, and TXT/JSON/CSV/HTML export"
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "GPL-2.0" }
+license = { text = "GPL-2.0-only" }
 authors = [{ name = "khaled.s.haddad" }]
 keywords = ["network", "reconnaissance", "arp", "ipv6", "ndp", "port-scanner", "scapy", "recon", "owlsec"]
 classifiers = [
