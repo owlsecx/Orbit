@@ -8,10 +8,14 @@ ARP scan · IPv6 NDP active & passive · RA option extraction · OS fingerprint 
   <img src="https://img.shields.io/badge/Category-ORecon-0a0a0a?style=flat-square&labelColor=b30000" alt="Category ORecon"/>
   <img src="https://img.shields.io/badge/License-GPL--2.0--only-0a0a0a?style=flat-square&labelColor=b30000" alt="License GPL-2.0-only"/>
   <img src="https://img.shields.io/badge/Python-3.8%2B-0a0a0a?style=flat-square&labelColor=b30000" alt="Python 3.8+"/>
-  <img src="https://img.shields.io/badge/Version-1.0-0a0a0a?style=flat-square&labelColor=b30000" alt="Version 1.0"/>
+  <img src="https://img.shields.io/badge/OwlSec-Toolkit-0a0a0a?style=flat-square&labelColor=b30000" alt="OwlSec Toolkit"/>
+  <img src="https://img.shields.io/badge/Version-2.0.0-0a0a0a?style=flat-square&labelColor=b30000" alt="Version 1.0"/>
 </p>
 
-<p align="center"><a href="https://owlsec.org"><b>owlsec.org</b></a></p>
+<p align="center">
+  <a href="https://github.com/owlsecx/Orbit/releases/tag/v2.0.0"><b>⬇️ Download v2.0.0</b></a> ·
+  <a href="https://owlsec.org"><b>owlsec.org</b></a>
+</p>
 
 ---
 
@@ -48,6 +52,12 @@ then exports a clean report.
 - **Export** — TXT / JSON / CSV / HTML
 - Interactive console TUI with built-in help
 
+## ⚙️ Requirements
+
+- **OS:** Linux (Debian / Owl OS / Ubuntu / Kali / Arch)
+- **Python:** 3.8+
+- **Python packages:** `scapy`
+
 ## 📥 Install
 
 ```bash
@@ -72,18 +82,26 @@ A Python package (`orbit/`): `deps`, `colours`, `constants`, `banner_help`,
 `ui`, `oui`, `netutil`, `export`, `ipv6util`, `module_arp`, `module_ndp`,
 `portscan`, `netinfo`, `ipv6calc`, `menu` and `entry_point`.
 
+---
+
 ## 🤝 Feedback and security
 
 Report suspected vulnerabilities privately to **team@owlsec.org**. See the [security policy](https://github.com/owlsecx/owl-os/blob/main/SECURITY.md).
 
-For non-security bugs and suggestions, [open an issue](https://github.com/owlsecx/Orbit/issues).
+For non-security bugs and suggestions, [open an issue](https://github.com/owlsecx/Orbit/issues). Pull requests are welcome.
 
-See [TRUST.md](https://github.com/owlsecx/owl-os/blob/main/TRUST.md) for release verification and licensing information.
+---
 
 ## 📦 Part of OwlSec Toolkit
 
 This tool is part of the [OwlSec collection](https://github.com/owlsecx/owl-os#tools) of 313 open-source tools. [Owl OS 1.0 Security Core](https://owlsec.org) includes 275+ original tools and 100+ industry-standard tools.
 
+🔗 [owlsec.org](https://owlsec.org)
+
+---
+
 ## ©️ License
 
-© 2026 Khaled.s.Haddad / Owlsec LLC — [GNU General Public License v2.0 only](LICENSE) (SPDX: `GPL-2.0-only`).
+© 2026 Khaled.s.Haddad / Owlsec LLC
+
+Released under the [GNU General Public License v2.0 only](LICENSE) (SPDX: `GPL-2.0-only`).
