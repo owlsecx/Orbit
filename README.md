@@ -1,4 +1,4 @@
-<h1 align="center">🦉 ORBIT</h1>
+<h1 align="center">🦉 Orbit</h1>
 
 <p align="center"><b>Strategic Network Reconnaissance</b><br/>
 ARP scan · IPv6 NDP active & passive · RA option extraction · OS fingerprint · vendor lookup · port scan · export</p>
@@ -9,7 +9,7 @@ ARP scan · IPv6 NDP active & passive · RA option extraction · OS fingerprint 
   <img src="https://img.shields.io/badge/License-GPL--2.0--only-0a0a0a?style=flat-square&labelColor=b30000" alt="License GPL-2.0-only"/>
   <img src="https://img.shields.io/badge/Python-3.8%2B-0a0a0a?style=flat-square&labelColor=b30000" alt="Python 3.8+"/>
   <img src="https://img.shields.io/badge/OwlSec-Toolkit-0a0a0a?style=flat-square&labelColor=b30000" alt="OwlSec Toolkit"/>
-  <img src="https://img.shields.io/badge/Version-2.0.0-0a0a0a?style=flat-square&labelColor=b30000" alt="Version 1.0"/>
+  <img src="https://img.shields.io/badge/Version-2.0.0-0a0a0a?style=flat-square&labelColor=b30000" alt="Version 2.0.0"/>
 </p>
 
 <p align="center">
